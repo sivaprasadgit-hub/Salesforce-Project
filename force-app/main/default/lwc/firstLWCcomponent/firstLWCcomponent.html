@@ -1,3 +1,23 @@
 <template>
-    <div>hello World</div>
+    <lightning-card title="Two way data Binding">
+        <div class="slds-m-around_medium">
+            <div>hello World</div>
+            <lightning-input type="text" label="Enter Course Name" onkeyup={changeHandler}>
+            </lightning-input>
+            <div>{fullname} is course of {title}</div>
+        </div> </lightning-card>
+        
+    <lightning-card title="Own component">
+        <div class="slds-m-horizontal_medium">
+            <lightning-input type="text" label="enter Name" onkeyup={changeHandler}></lightning-input>
+            <div>{fullname} is learning by salesforce {title}</div>
+        </div>
+    </lightning-card>
+
+    <lightning-card title="Track Property">
+        <div class="slds-m-horizontal_medium">
+            <lightning-input type="text" label="enter City Name" onkeyup={trackHandler}></lightning-input>
+            <div>{address.city} is my city</div>
+        </div>
+    </lightning-card>
 </template>
